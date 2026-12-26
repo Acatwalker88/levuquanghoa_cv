@@ -1,15 +1,285 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfolio of Le Vu Quang Hoa, a senior UI/UX, game interface, and web designer based in Niagara Falls, Ontario." />
-    <meta name="theme-color" content="#050b14" />
-    <title>Le Vu Quang Hoa | UI/UX &amp; Game Interface Designer</title>
-    <script type="module" crossorigin src="./assets/index-Df75yc9k.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DtsTVgvX.css">
-  </head>
-  <body>
-    <div id="root"></div>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b13">
+  <meta name="description" content="Selected game interface, product, and web design work by Vu Quang Hoa, a UI/UX designer based in Niagara Falls, Ontario.">
+  <title>Vu Quang Hoa | UI/UX &amp; Web Design</title>
+  <link rel="icon" type="image/webp" href="work/hoa-mark.webp">
+  <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top" aria-label="Vu Quang Hoa, return to top"><span>L</span>VQH<i aria-hidden="true"></i></a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+      </nav>
+      <a class="button button-quiet header-contact" href="#contact">Get in touch</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero-section wrap" aria-labelledby="page-title">
+      <div class="hero lit-frame">
+        <div class="hero-copy">
+          <p class="kicker">UI/UX · Game UI · Web design</p>
+          <h1 id="page-title">Vu Quang <span>Hoa</span></h1>
+          <p class="hero-intro">I design game interfaces, responsive websites, and the component systems that hold them together.</p>
+          <a class="button button-primary" href="#work">Explore my work</a>
+        </div>
+
+        <div class="hero-stage">
+          <div class="hero-slides" id="featured-visual" aria-label="Featured project artwork" data-hero-visual>
+            <figure class="hero-slide is-active" data-slide="tailfinder" style="--scene: url('work/tailfinder-home.webp'); --scene-color: #fde0a1">
+              <div class="hero-photo"><img src="work/tailfinder-home.webp" width="900" height="1600" fetchpriority="high" alt="Tailfinder home screen with an orange cat character and a prominent Play button"></div>
+            </figure>
+            <figure class="hero-slide" data-slide="reef-riders" style="--scene: url('work/reef-riders.webp'); --scene-color: #5de5fa" aria-hidden="true">
+              <div class="hero-photo"><img src="work/reef-riders.webp" width="900" height="1600" fetchpriority="low" alt="Reef Riders ocean-themed home screen with the Play action above the inventory and equipment navigation"></div>
+            </figure>
+            <figure class="hero-slide" data-slide="neon-muse" style="--scene: url('work/neon-muse.webp'); --scene-color: #c6fa78" aria-hidden="true">
+              <div class="hero-photo"><img src="work/neon-muse.webp" width="900" height="1600" fetchpriority="low" alt="Neon Muse fashion game home screen with monochrome character art and lime interface accents"></div>
+            </figure>
+            <figure class="hero-slide" data-slide="alien-race" style="--scene: url('work/alien-race.webp'); --scene-color: #c5abff" aria-hidden="true">
+              <div class="hero-photo"><img src="work/alien-race.webp" width="900" height="1600" fetchpriority="low" alt="Alien Rush Racers arcade home screen with a purple racing car and green Race button"></div>
+            </figure>
+          </div>
+          <div class="hero-caption">
+            <div>
+              <p class="hero-project-title" data-hero-title>Tailfinder</p>
+              <p class="hero-project-type" data-hero-type>Casual mobile game UI system</p>
+            </div>
+            <a class="button button-glass" href="#tailfinder" data-hero-case aria-label="View case study for Tailfinder">View case study</a>
+          </div>
+          <p class="sr-only" role="status" data-hero-status></p>
+        </div>
+      </div>
+
+      <div class="filmstrip" role="group" aria-label="Choose a featured project" data-filmstrip>
+        <button type="button" aria-pressed="true" aria-controls="featured-visual" data-feature="tailfinder">
+          <img src="work/tailfinder-home.webp" width="900" height="1600" alt="">
+          <span>Tailfinder</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="featured-visual" data-feature="reef-riders">
+          <img src="work/reef-riders.webp" width="900" height="1600" alt="">
+          <span>Reef Riders</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="featured-visual" data-feature="neon-muse">
+          <img src="work/neon-muse.webp" width="900" height="1600" alt="">
+          <span>Neon Muse</span>
+        </button>
+        <button type="button" aria-pressed="false" aria-controls="featured-visual" data-feature="alien-race">
+          <img src="work/alien-race.webp" width="900" height="1600" alt="">
+          <span>Alien Rush Racers</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="work-section wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading" data-reveal>
+        <h2 id="work-title">Selected work</h2>
+        <p>Mobile game interfaces and the visual systems behind them.</p>
+      </div>
+
+      <div class="project-stack">
+        <article class="project-card lit-frame" id="tailfinder" data-project data-reveal style="--project-accent: #ffc68f; --project-scene: url('work/tailfinder-home.webp')">
+          <div class="project-copy">
+            <p class="project-type">Casual mobile game UI system</p>
+            <h3>Tailfinder</h3>
+            <p class="project-summary">A playful collection loop built around quick navigation, readable rewards, and a reusable visual language.</p>
+            <button class="button button-outline" type="button" data-case-trigger aria-label="View case study for Tailfinder">View case study</button>
+          </div>
+          <div class="project-art">
+            <img class="art-screen" data-frame="Home interface" src="work/tailfinder-home.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Tailfinder home screen centered on the player’s character and Play action">
+            <img class="art-screen secondary-screen" data-frame="Progression map" src="work/tailfinder-map.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Tailfinder Coral Caves map with a winding path of level markers">
+          </div>
+          <template data-case-extra>
+            <img data-frame="Component library" src="work/tailfinder-kit.webp" width="1448" height="1086" alt="Tailfinder design board with reward cards, navigation, badges, icons, and button states">
+          </template>
+          <template data-case-notes>
+            <p>Compare the home screen’s primary Play action with the map’s level markers. The component board shows how navigation, reward cards, and button states carry across those screens.</p>
+            <ul class="tag-list" aria-label="Design scope"><li>Player flow</li><li>Shop UI</li><li>Reward loops</li><li>Component kit</li></ul>
+          </template>
+        </article>
+
+        <article class="project-card project-flipped lit-frame" id="reef-riders" data-project data-reveal style="--project-accent: #75e6fa; --project-scene: url('work/reef-riders.webp')">
+          <div class="project-copy">
+            <p class="project-type">Fishing adventure UI system</p>
+            <h3>Reef Riders</h3>
+            <p class="project-summary">An ocean-bright interface for progression, equipment, and daily rewards, designed around touch controls.</p>
+            <button class="button button-outline" type="button" data-case-trigger aria-label="View case study for Reef Riders">View case study</button>
+          </div>
+          <div class="project-art">
+            <img class="art-screen" data-frame="Home interface" src="work/reef-riders.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Reef Riders game home with a blue reef backdrop, Play control, and lower navigation">
+            <img class="art-screen secondary-screen" data-frame="UI system" src="work/reef-riders-kit.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Reef Riders interface kit showing inventory, equipment, reward cards, and navigation components">
+          </div>
+          <template data-case-notes>
+            <p>The home screen keeps Play prominent while giving equipment and rewards consistent navigation. The UI system shows the cards, icons, and states used to support those choices.</p>
+            <ul class="tag-list" aria-label="Design scope"><li>HUD</li><li>Inventory</li><li>Daily rewards</li><li>Design tokens</li></ul>
+          </template>
+        </article>
+
+        <article class="project-card lit-frame" id="neon-muse" data-project data-reveal style="--project-accent: #c5ef80; --project-scene: url('work/neon-muse.webp')">
+          <div class="project-copy">
+            <p class="project-type">Fashion game interface</p>
+            <h3>Neon Muse</h3>
+            <p class="project-summary">Monochrome layouts, lime interaction states, and modular commerce patterns for a fashion game.</p>
+            <button class="button button-outline" type="button" data-case-trigger aria-label="View case study for Neon Muse">View case study</button>
+          </div>
+          <div class="project-art">
+            <img class="art-screen" data-frame="Home interface" src="work/neon-muse.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Neon Muse home screen with a black and white character and lime Play button">
+            <img class="art-board" data-frame="Component library" src="work/neon-muse-kit.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Neon Muse design board with character UI, typography, navigation icons, and button states">
+          </div>
+          <template data-case-notes>
+            <p>The artwork and typography set the editorial tone. Lime highlights distinguish primary actions and active states across the home screen and component library.</p>
+            <ul class="tag-list" aria-label="Design scope"><li>Art direction</li><li>Character UI</li><li>Commerce</li><li>UI library</li></ul>
+          </template>
+        </article>
+
+        <article class="project-card project-flipped lit-frame" id="alien-race" data-project data-reveal style="--project-accent: #c3acff; --project-scene: url('work/alien-race.webp')">
+          <div class="project-copy">
+            <p class="project-type">Arcade racing UI concept</p>
+            <h3>Alien Rush Racers</h3>
+            <p class="project-summary">A high-energy racing interface with a clear primary action and a reusable set of HUD icons and states.</p>
+            <button class="button button-outline" type="button" data-case-trigger aria-label="View case study for Alien Rush Racers">View case study</button>
+          </div>
+          <div class="project-art">
+            <img class="art-screen" data-frame="Home interface" src="work/alien-race.webp" width="900" height="1600" loading="lazy" decoding="async" alt="Alien Rush Racers home screen with a prominent green Race button and a purple arcade car">
+            <img class="art-board" data-frame="Icon and state kit" src="work/alien-race-kit.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Alien Rush Racers icon set with game navigation, status icons, and action button states">
+          </div>
+          <template data-case-notes>
+            <p>The central Race action and the bottom navigation sit in distinct areas of the home screen. The icon sheet brings the same shapes and colors into settings, rewards, and secondary controls.</p>
+            <ul class="tag-list" aria-label="Design scope"><li>Home screen</li><li>HUD icons</li><li>States</li><li>Unity handoff</li></ul>
+          </template>
+        </article>
+      </div>
+    </section>
+
+    <section class="web-section wrap" id="web" aria-labelledby="web-title">
+      <div class="section-heading" data-reveal>
+        <h2 id="web-title">Web &amp; commerce</h2>
+        <p>Landing page and storefront work focused on hierarchy and conversion.</p>
+      </div>
+      <div class="web-grid">
+        <article class="web-card lit-frame" id="campaign-page" data-project data-reveal style="--project-accent: #f7d19b; --project-scene: url('work/ab-landing.webp')">
+          <div class="web-art">
+            <img data-frame="Landing page" src="work/ab-landing.webp" width="1600" height="1000" loading="lazy" decoding="async" alt="Campaign landing page with gold artwork, a countdown, and a central call to action">
+          </div>
+          <div class="web-copy">
+            <div>
+              <p class="project-type">Web design</p>
+              <h3>Campaign landing page</h3>
+              <p class="project-summary">A single-page campaign design built around a timed offer and one primary action.</p>
+            </div>
+            <button class="button button-outline" type="button" data-case-trigger aria-label="View the campaign landing page design">View design</button>
+          </div>
+        </article>
+
+        <article class="web-card lit-frame" id="storefront" data-project data-reveal style="--project-accent: #f7bacd; --project-scene: url('work/ecommerce.webp')">
+          <div class="web-art web-art-store">
+            <img data-frame="Storefront layout" src="work/ecommerce.webp" width="512" height="1600" loading="lazy" decoding="async" alt="E-commerce storefront based on editorial product photography and repeating collection and product modules">
+          </div>
+          <div class="web-copy">
+            <div>
+              <p class="project-type">E-commerce UI</p>
+              <h3>Online storefront</h3>
+              <p class="project-summary">An editorial storefront layout that leads visitors from collections into product browsing.</p>
+            </div>
+            <button class="button button-outline" type="button" data-case-trigger aria-label="View the online storefront design">View design</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience-section wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading" data-reveal>
+        <h2 id="experience-title">Experience</h2>
+        <p>Interface design, campaign work, and game art across teams and markets.</p>
+      </div>
+
+      <div class="experience-layout" data-reveal>
+        <div>
+          <h3>Selected roles</h3>
+          <ol class="timeline">
+            <li>
+              <span class="timeline-date">2023–2024</span>
+              <div><h4>Vibe Valley Marketing</h4><p class="timeline-role">Graphic Web Designer</p><p>Cross-functional campaign work contributed to 25% month-over-month sales growth.</p></div>
+            </li>
+            <li>
+              <span class="timeline-date">2022–2024</span>
+              <div><h4>Ju-Ju Serviced Trading Group</h4><p class="timeline-role">Graphic Web Designer</p><p>Website and app improvements increased engagement by 10% in 2023 and 15% in the first half of 2024.</p></div>
+            </li>
+            <li>
+              <span class="timeline-date">2019–2022</span>
+              <div><h4>Aquoz Solutions</h4><p class="timeline-role">Graphic Web Designer · UI/UX</p><p>UI/UX and SEO work supported 5% monthly traffic growth and a 12% sales increase.</p></div>
+            </li>
+            <li>
+              <span class="timeline-date">2014–2016</span>
+              <div><h4>My Famous Soft</h4><p class="timeline-role">2D Game Artist</p><p>Created child-friendly educational app assets and aligned visual decisions with learning goals.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="education">
+          <h3>Education</h3>
+          <ul>
+            <li><h4>MA, Digital Media &amp; Global Communication</h4><p>University of Niagara Falls Canada</p><p>In progress · 4.0 GPA</p></li>
+            <li><h4>Postgraduate Certificate, Business Management</h4><p>Saskatchewan Polytechnic · 2025</p></li>
+            <li><h4>Bachelor&rsquo;s Degree, Urban Planning</h4><p>Ho Chi Minh City University of Architecture · 2010</p></li>
+          </ul>
+          <h3 class="skills-heading" id="about">Design toolkit</h3>
+          <ul class="tag-list" aria-label="Design skills">
+            <li>Figma prototyping</li><li>Game UI systems</li><li>Responsive UI/UX</li><li>Adobe Creative Suite</li><li>HTML, CSS &amp; JavaScript</li><li>Production handoff</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title" data-reveal>
+      <div class="contact-panel lit-frame">
+        <div>
+          <h2 id="contact-title">Let&rsquo;s work together</h2>
+          <p>Based in Niagara Falls, Ontario. Open to UI/UX, game interface, and web design opportunities.</p>
+          <a class="button button-primary" href="mailto:levuquanghoa@gmail.com">levuquanghoa@gmail.com</a>
+        </div>
+        <img src="work/hoa-mark.webp" width="316" height="360" loading="lazy" decoding="async" alt="Vu Quang Hoa’s gold and purple cat emblem">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a class="wordmark" href="#top" aria-label="Vu Quang Hoa, return to top"><span>L</span>VQH<i aria-hidden="true"></i></a>
+    <p>© 2026 Le Vu Quang Hoa</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <dialog id="case-dialog" aria-labelledby="case-title" aria-describedby="case-summary">
+    <div class="dialog-inner">
+      <div class="case-heading">
+        <div>
+          <p class="project-type" data-case-type></p>
+          <h2 id="case-title" data-case-title></h2>
+        </div>
+        <button class="button button-quiet" type="button" data-case-close autofocus>Close</button>
+      </div>
+      <p id="case-summary" class="dialog-summary" data-case-summary></p>
+      <figure class="case-frame">
+        <div class="case-image-wrap"><img data-case-image alt=""></div>
+        <figcaption data-case-caption></figcaption>
+      </figure>
+      <div class="case-actions">
+        <div class="case-frame-list" data-case-frames role="group" aria-label="Choose a screen"></div>
+        <a class="case-original" data-case-original target="_blank" rel="noopener">Open full-size image <span class="sr-only">(new tab)</span></a>
+      </div>
+      <div class="case-notes" data-case-notes-live></div>
+      <p class="sr-only" role="status" data-case-status></p>
+    </div>
+  </dialog>
+</body>
 </html>
