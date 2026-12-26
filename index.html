@@ -8,7 +8,7 @@
   <title>Vu Quang Hoa | UI/UX &amp; Web Design</title>
   <link rel="icon" type="image/webp" href="work/hoa-mark.webp">
   <link rel="preload" href="assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=crest">
   <script src="portfolio.js" defer></script>
 </head>
 <body id="top">
@@ -243,12 +243,23 @@
 
     <section class="contact-section wrap" id="contact" aria-labelledby="contact-title" data-reveal>
       <div class="contact-panel lit-frame">
-        <div>
-          <h2 id="contact-title">Let&rsquo;s work together</h2>
+        <div class="contact-copy">
+          <h2 class="contact-heading" id="contact-title">
+            <span class="contact-heading-lead">Let&rsquo;s work</span>
+            <span class="contact-heading-mark">
+              <span aria-hidden="true" class="contact-heading-outline">together</span>
+              <span class="contact-heading-fill">together</span>
+            </span>
+          </h2>
           <p>Based in Niagara Falls, Ontario. Open to UI/UX, game interface, and web design opportunities.</p>
           <a class="button button-primary" href="mailto:levuquanghoa@gmail.com">levuquanghoa@gmail.com</a>
         </div>
-        <img src="work/hoa-mark.webp" width="316" height="360" loading="lazy" decoding="async" alt="Vu Quang Hoa’s gold and purple cat emblem">
+        <figure class="contact-art">
+          <span class="contact-energy" aria-hidden="true"></span>
+          <div class="contact-crest">
+            <img src="assets/hoa-crest-3d.webp" width="900" height="900" loading="lazy" decoding="async" alt="Vu Quang Hoa’s cat crest in polished gold and glossy plum lacquer">
+          </div>
+        </figure>
       </div>
     </section>
   </main>
